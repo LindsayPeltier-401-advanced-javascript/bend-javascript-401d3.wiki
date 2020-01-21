@@ -13,7 +13,3 @@ OAuth is about authorization, and not directly about authentication. What's the 
 7. The application decodes the identity provider's response, and carries on accordingly.
 8. (OAuth only) The response includes an access token which the application can use to gain direct access to the identity provider's services on the user's behalf.
 [(Source)](https://en.wikipedia.org/wiki/OAuth)
-
-
-
-The unfortunate answer is that OAuth security does have vulnerabilities. 
